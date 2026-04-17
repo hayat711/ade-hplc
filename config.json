@@ -1,0 +1,16 @@
+{
+  "data_dirs": [
+    "/Users/hayat/Desktop/25"
+  ],
+  "output_dir": "output/results",
+  "output_formats": [
+    "mocca2",
+    "csv"
+  ],
+  "channel_filter": "DAD1A",
+  "exclude_pattern": [
+    "wash"
+   
+  ],
+  "max_workers": 10
+}

@@ -1,0 +1,14 @@
+﻿<FileSet>
+  <Files>
+    <File Path="quality_control.dx" Identifier="5c788721a212100df62be3a5318db657"></File>
+    <File Path="quality_control.rx" Identifier="cc127b66b8dcccc22871efdb161eddd4"></File>
+    <File Path="sample1.dx" Identifier="8e0ddcf733fbd67f7481db3369086504"></File>
+    <File Path="sample1.rx" Identifier="77d57d384822f405700e5b7d35e8b0f7"></File>
+    <File Path="sample2.dx" Identifier="bbe4afa6dab6c0642da67ef6596bdbd3"></File>
+    <File Path="sample2.rx" Identifier="288286ba449386e6c215dc5a1bf04f3b"></File>
+    <File Path="sample3.dx" Identifier="ea8f59f094b1676b3aad31f6be632d49"></File>
+    <File Path="sample3.rx" Identifier="6f4e2250c3c85b126fd4a6ad1badd225"></File>
+    <File Path="standard_mix.dx" Identifier="248790411f311292a0ff10dc63aade5a"></File>
+    <File Path="standard_mix.rx" Identifier="9ec3677115762e6ba9bcb3b7e5172273"></File>
+  </Files>
+</FileSet>
