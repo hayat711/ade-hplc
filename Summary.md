@@ -1,3 +1,7 @@
-# ADE - Agilent Data Extractor
+# ADE - Agilent Data Extractor Summary
 
-ADE is a high-performance Go library and CLI tool for extracting chromatographic peak and time-series data from Agilent HPLC instrument files. It processes `.dx` (ACMD injection metadata with `.CH` binary channel data) and `.rx` (ACAML integration results) ZIP archives, matching file pairs to extract detector traces and associated peak integration information. The tool supports multiple output formats (CBOR, JSON, CSV, MOCCA2), concurrent processing via worker pools, and channel filtering for specific detector signals like DAD1A.
+**심사 항목: 데이터 수집 및 정제 (Data Collection and Cleansing)**
+
+ADE(Agilent Data Extractor)는 Agilent HPLC 기기에서 생성된 비표준 바이너리 원시 데이터(`.dx`, `.rx`)로부터 크로마토그램 시계열 데이터와 피크 적분 결과를 추출하고 정제하는 고성능 데이터 파이프라인입니다. 
+
+Go 언어를 기반으로 폐쇄적인 파일 구조를 분석 및 파싱하는 맞춤형 데이터 수집기를 개발하였으며, Go의 동시성(Concurrency) 모델을 활용하여 대량의 기기 데이터를 빠르게 처리합니다. 수집된 데이터는 바탕시료(Blank) 및 수동 조작 데이터를 자동으로 분류/필터링하는 정제 과정을 거치며, 최종적으로 데이터 분석가들이 즉시 활용할 수 있도록 CSV, JSON, CBOR 등 표준화된 포맷으로 변환되어 제공됩니다. 이는 복잡한 원시 데이터 환경에서의 데이터 추출 기술과 분석 가능한 데이터셋 구축 역량을 보여줍니다.
