@@ -2,13 +2,13 @@
 
 **ADE** is a high-performance, modular Go library and CLI tool designed for extracting peak and time-series chromatographic data from Agilent HPLC instrument files.
 
-## 심사 평가 항목: 데이터 수집 및 정제 (Evaluation Criteria: Data Collection and Cleansing)
+## 데이터 수집 및 정제 (Evaluation Criteria: Data Collection and Cleansing)
 
 This project demonstrates strong capabilities in **data engineering and pipeline architecture**, specifically focusing on the extraction and cleansing of closed, non-standardized instrument data into a format immediately usable for downstream data science workflows.
 
 > For complete library API references, CLI usage instructions, and system architecture details, please refer to the [Original README.md](README_detailed.md).
 
-### 🎯 Core Data Engineering Pipeline (Data Lifecycle)
+###  Core Data Engineering Pipeline (Data Lifecycle)
 
 To process tens of thousands of proprietary binary archives with high throughput, a highly optimized data engineering lifecycle was implemented:
 
